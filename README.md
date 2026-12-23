@@ -6,7 +6,7 @@
 
 A first-person story game in an autumn oak wood. You are Hazel, a red squirrel. Winter is eight days away, the pantry is empty, and there is a cabin in the clearing with a cake on the table. Its owner, Earl Boggs, takes this personally.
 
-It needs a browser with WebGL 2 and a proper graphics chip. The first visit downloads about 30 MB. The picture gets less fine by itself when the machine cannot keep up. Best with sound.
+It needs a browser with WebGL 2 and a proper graphics chip. The first visit downloads about 32 MB. The picture gets less fine by itself when the machine cannot keep up. Best with sound.
 
 ## Controls
 
